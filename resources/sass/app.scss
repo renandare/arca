@@ -1,1 +1,321 @@
-//
+// Fonts
+@import url('https://fonts.googleapis.com/css?family=Nunito');
+
+// Variables
+@import 'variables';
+
+// Bootstrap
+@import '~bootstrap/scss/bootstrap';
+
+// Styles   
+html, body{height:100%; margin:0;padding:0}
+.s003 {
+    min-height: 100vh;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -ms-flex-align: center;
+    align-items: center;
+    /* font-family: 'Poppins', sans-serif; */
+    background-size: cover;
+    background-position: center center;
+    padding: 15px;
+}
+.s003 form {
+    width: 100%;
+    max-width: 790px;
+    margin-bottom: 0;
+}
+.s003 form .inner-form {
+    background: #fff;
+    display: -ms-flexbox;
+    display: flex;
+    width: 100%;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -ms-flex-align: center;
+    align-items: center;
+    box-shadow: 0px 8px 20px 0px rgba(0, 0, 0, 0.15);
+    border-radius: 3px;
+}
+.s003 form .inner-form .input-field.second-wrap {
+    -ms-flex-positive: 1;
+    flex-grow: 1;
+}
+.s003 form .inner-form .input-field {
+    height: 68px;
+}
+.s003 form .inner-form .input-field input {
+    height: 100%;
+    background: transparent;
+    border: 0;
+    display: block;
+    width: 100%;
+    padding: 10px 32px;
+    font-size: 16px;
+    color: #555;
+}
+button, input {
+    overflow: visible;
+}
+button, input, optgroup, select, textarea {
+    font-family: sans-serif;
+    font-size: 100%;
+    line-height: 1.15;
+    margin: 0;
+}
+.s003 form .inner-form .input-field.third-wrap {
+    width: 74px;
+}
+.s003 form .inner-form .input-field {
+    height: 68px;
+}
+.s003 form .inner-form .input-field.third-wrap .btn-search {
+    height: 100%;
+    width: 100%;
+    white-space: nowrap;
+    color: #fff;
+    border: 0;
+    cursor: pointer;
+    background: #63c76a;
+    transition: all .2s ease-out, color .2s ease-out;
+}
+button, html [type="button"], [type="reset"], [type="submit"] {
+    -webkit-appearance: button;
+}
+button, select {
+    text-transform: none;
+}
+button, input {
+    overflow: visible;
+}
+button, input, optgroup, select, textarea {
+    font-family: sans-serif;
+    font-size: 100%;
+    line-height: 1.15;
+    margin: 0;
+}
+.s003 form .inner-form .input-field.third-wrap .btn-search svg {
+    width: 16px;
+}
+svg:not(:root) {
+    overflow: hidden;
+}
+.s003 form .inner-form .input-field input:hover, .s003 form .inner-form .input-field input:focus {
+    box-shadow: none;
+    outline: 0;
+    border-color: #fff;
+  }
+  .s003 form .inner-form .input-field.third-wrap .btn-search:hover {
+    background: #50c058;
+  }
+  
+  .s003 form .inner-form .input-field.third-wrap .btn-search:focus {
+    outline: 0;
+    box-shadow: none;
+  }
+  .event {
+    display: inline-block;
+    width: 100% !important;
+    height: 150px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    border: 1px solid #607D8D;
+    vertical-align: middle;
+}
+
+    .event .date {
+        display: inline-block;
+        width: 152px;
+        height: 150px;
+        text-align: center;
+        background-color: #607D8D;
+        vertical-align: middle;
+        overflow: hidden;
+        float: right !important;
+    }
+
+        .event .date .day {
+            font-size: 70px;
+            color: #fff;
+            margin-top: 20px;
+        }
+
+        .event .date .month {
+            font-size: 30px;
+            color: #fff;
+        }
+
+    .event .img {
+        display: inline-block;
+        width: 150px;
+        height: 150px;
+        vertical-align: top;
+        overflow: hidden;
+    }
+
+        .event .img img {
+            width: 100%;
+            height: auto;
+            vertical-align: middle;
+        }
+
+    .event .desc {
+        display: inline-block;
+        padding: 20px;
+        font-size: 15px;
+        overflow: hidden;
+        vertical-align: middle;
+    }
+
+    .event .social {
+        font-size: 25px;
+        overflow: hidden;
+    }
+
+        .event .social .si {
+            display: inline-block;
+            width: 100%;
+            clear: both;
+            vertical-align: middle;
+            overflow: hidden;
+        }
+
+        .event .social .facebook {
+            color: rgb(48, 88, 145) !important;
+        }
+
+        .event .social .twitter {
+            color: rgb(79, 213, 248) !important;
+        }
+
+        .event .social .google-plus {
+            color: rgb(221, 75, 57) !important;
+        }
+
+        .event .social .facebook:hover {
+            color: #607D8D !important;
+        }
+
+        .event .social .twitter:hover {
+            color: #607D8D !important;
+        }
+
+        .event .social .google-plus:hover {
+            color: #607D8D !important;
+        }
+.mb-10{
+    margin-bottom: 10px;
+}
+.mt-10 {
+    margin-top: 10px;
+}
+#notfound {
+    position: relative;
+    height: 100vh;
+  }
+  
+  #notfound .notfound {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    -webkit-transform: translate(-50%, -50%);
+        -ms-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+  }
+  
+  .notfound {
+    max-width: 410px;
+    width: 100%;
+    text-align: center;
+  }
+  
+  .notfound .notfound-404 {
+    height: 280px;
+    position: relative;
+    z-index: -1;
+  }
+  
+  .notfound .notfound-404 h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 230px;
+    margin: 0px;
+    font-weight: 900;
+    position: absolute;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+        -ms-transform: translateX(-50%);
+            transform: translateX(-50%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: cover;
+    background-position: center;
+  }
+  
+  
+  .notfound h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: #000;
+    font-size: 24px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-top: 0;
+  }
+  
+  .notfound p {
+    font-family: 'Montserrat', sans-serif;
+    color: #000;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    margin-top: 0px;
+  }
+  
+  .notfound a {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+    text-transform: uppercase;
+    background: #0046d5;
+    display: inline-block;
+    padding: 15px 30px;
+    border-radius: 40px;
+    color: #fff;
+    font-weight: 700;
+    -webkit-box-shadow: 0px 4px 15px -5px #0046d5;
+            box-shadow: 0px 4px 15px -5px #0046d5;
+  }
+@media screen and (max-width:640px) {
+    .event .desc h3 {
+        font-size: 15px;
+    }
+
+    .event {
+        height: 100px;
+    }
+
+        .event .date {
+            width: 100px;
+            height: 100px;
+        }
+
+            .event .date .day {
+                font-size: 20px;
+            }
+
+        .event .img {
+            width: 100px;
+            height: 100px;
+        }
+
+        .event .social {
+            font-size: 16px;
+        }
+}
+
+@media screen and (max-width:480px) {
+    .event .img {
+        display: none;
+    }
+}
