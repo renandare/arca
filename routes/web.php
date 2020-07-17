@@ -1,18 +1,16 @@
 <?php
 
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 
-/*
-|--------------------------------------------------------------------------
-| Web Routes
-|--------------------------------------------------------------------------
-|
-| Here is where you can register web routes for your application. These
-| routes are loaded by the RouteServiceProvider within a group which
-| contains the "web" middleware group. Now create something great!
-|
-*/
+//-> ADMIN ROUTES
+Route::resource('/admin', 'AdminController', [
+    'except' => ['show','destroy'], //we won't have destroy and show methods on admin panel
+]);
+Auth::routes();
 
-Route::get('/', function () {
-    return view('welcome');
-});
+//-> SITE ROUTES
+Route::get('/','HomeController@index');
+Route::get('/home', 'HomeController@index')->name('site.index');
+Route::get('/search', 'HomeController@search')->name('site.search');
+Route::get('/{title?}', 'HomeController@detail')->name('site.detail');
