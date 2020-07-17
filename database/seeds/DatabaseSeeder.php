@@ -11,6 +11,9 @@ class DatabaseSeeder extends Seeder
      */
     public function run()
     {
-        // $this->call(UserSeeder::class);
+        $this->call(CreateUsersSeeder::class);
+        $this->call(CreateCategoriesSeeder::class);
+        $this->call(CreateCompaniesSeeder::class);
+        $this->call(CreateCategoryCompanySeeder::class);
     }
 }
