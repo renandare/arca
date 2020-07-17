@@ -51,12 +51,14 @@ You can now access the server at http://localhost:8000
 **If you wanna run this project using docker**
 
     docker run --name mysql -p 3306:3306 -e MYSQL_ALLOW_EMPTY_PASSWORD=yes -d mysql:5
-    docker run -p 8000:80 --link mysql:mysql -v $pwd/:/var/www/localhost/htdocs -v $pwd/storage/logs:/var/log/nginx --name arca -d adrianoluis/laravel
+    docker run -p 8000:80 --link mysql:mysql -v $pwd/:/var/www/localhost/htdocs 
+    -v $pwd/storage/logs:/var/log/nginx --name arca -d adrianoluis/laravel
     docker exec -it arca php artisan serve
 
 **Admin info**
+
     URL: /admin
     Login: admin@arcasolutions.com.br
     pass: admin
-	
+    
 After all, Enjoy!
